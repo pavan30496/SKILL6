@@ -11,10 +11,10 @@ public class Book {
     }
 
     public Book(int id, String title, String author, double price) {
-        this.id=id;
-        this.title=title;
-        this.author=author;
-        this.price=price;
+        this.id = id;
+        this.title = title;
+        this.author = author;
+        this.price = price;
     }
 
     public int getId() {
@@ -22,7 +22,7 @@ public class Book {
     }
 
     public void setId(int id) {
-        this.id=id;
+        this.id = id;
     }
 
     public String getTitle() {
@@ -30,7 +30,7 @@ public class Book {
     }
 
     public void setTitle(String title) {
-        this.title=title;
+        this.title = title;
     }
 
     public String getAuthor() {
@@ -38,7 +38,7 @@ public class Book {
     }
 
     public void setAuthor(String author) {
-        this.author=author;
+        this.author = author;
     }
 
     public double getPrice() {
@@ -46,6 +46,6 @@ public class Book {
     }
 
     public void setPrice(double price) {
-        this.price=price;
+        this.price = price;
     }
 }
